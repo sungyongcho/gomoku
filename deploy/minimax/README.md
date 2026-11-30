@@ -1,8 +1,9 @@
 # Minimax deployment (Oracle Cloud)
 
 Runs the minimax engine on an Oracle Cloud Always Free instance (`VM.Standard.A1.Flex`,
-2 OCPU / 12 GB, aarch64) on port 8080. AlphaZero stays on GCP (`deploy/alphazero/`). Public
-routing goes through the Cloudflare Worker in `deploy/cloudflare/`.
+2 OCPU / 12 GB, aarch64) on port 8080. AlphaZero runs on an Oracle Cloud instance of its own
+(`deploy/alphazero-oracle/`). Public routing goes through the Cloudflare Worker in
+`deploy/cloudflare/`.
 
 This directory manages only Minimax. Other services on the instance deploy from their own
 repositories.
